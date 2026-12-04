@@ -1,0 +1,15 @@
+{
+  "domain": "powerlink2",
+  "name": "Visonic PowerMax (PowerLink2)",
+  "codeowners": [
+    "@mustardoh2"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/mustardoh2/ha-powerlink2",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/mustardoh2/ha-powerlink2/issues",
+  "requirements": [],
+  "version": "1.0.6"
+}
