@@ -1,0 +1,57 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Visonic PowerLink2",
+        "description": "Log in with the same user and password you use for the PowerLink2 web interface.",
+        "data": {
+          "host": "Host (IP address of the PowerLink2)",
+          "username": "Username",
+          "password": "Password",
+          "language": "Language of the PowerLink2 web interface"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-enter PowerLink2 login",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot reach the PowerLink2. Check the IP address and firewall rules.",
+      "invalid_auth": "Login rejected. Check username and password.",
+      "unknown_response": "The PowerLink2 answered, but the response could not be read. Check the language setting and enable debug logging."
+    },
+    "abort": {
+      "already_configured": "This PowerLink2 is already configured.",
+      "reauth_successful": "Login updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Polling interval",
+          "language": "Language of the PowerLink2 web interface",
+          "code": "Code required in Home Assistant to disarm (optional, checked by Home Assistant only)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "ready": { "name": "Ready" },
+      "zone": { "name": "Zone {zone}" },
+      "zone_battery": { "name": "Zone {zone} battery" },
+      "zone_problem": { "name": "Zone {zone} problem" }
+    },
+    "sensor": {
+      "panel_status": { "name": "Panel status" }
+    }
+  },
+  "exceptions": {
+    "invalid_code": { "message": "Invalid code." }
+  }
+}
